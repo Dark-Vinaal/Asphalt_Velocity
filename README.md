@@ -1,6 +1,6 @@
-# 🏎️ Asphalt Velocity V2
+## 🏎️ Asphalt Velocity `V2`
 
-A modern, responsive car enthusiast website built with **React** and **Tailwind CSS**. Showcasing the world's most prestigious automotive brands with stunning visuals and smooth animations.
+- A modern, responsive car enthusiast website built with **React** and **Tailwind CSS**. Showcasing the world's most prestigious automotive brands with stunning visuals and smooth animations.
 
 > Note : This is a `Version 2` of previous `Version 1` - [View V1](https://github.com/Dark-Vinaal/Asphalt_Velocity-V1/)
 
@@ -15,49 +15,6 @@ A modern, responsive car enthusiast website built with **React** and **Tailwind 
 - ⚡ **Smooth Animations** - Engaging transitions and hover effects
 - 🎯 **Component-Based Architecture** - Clean, maintainable React components
 - 📊 **JSON Data Management** - Easy-to-update brand information
-
----
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-- Node.js (v14 or higher)
-- npm or yarn
-
-### Installation
-
-1. **Move Assets and Logos to public folder (required for React):**
-   ```bash
-   # Move Assets folder to public
-   move Assets public\Assets
-   
-   # Move Logos folder to public
-   move Logos public\Logos
-   ```
-   
-> **Note:** React serves static files from the `public` folder. The `Assets` and `Logos` folders need to be in `public` for the videos and images to load correctly.
-
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Start the development server:**
-   ```bash
-   npm start
-   ```
-
-4. **Open your browser:**
-   Navigate to `http://localhost:3000`
-
-### Build for Production
-
-```bash
-npm run build
-```
-
-> This creates an optimized production build in the `build` folder.
 
 ---
 
@@ -163,49 +120,49 @@ Edit `src/brands.json` to add new brands:
 
 ---
 
-## 🔧 Development
-
-The app uses Create React App under the hood. For advanced configuration, you can eject:
-
-```bash
-npm run eject
-```
-
-> **Note:** This is a one-way operation!
-
----
-
-## 📝 License
-
-> This project is under MIT License
-
----
-
 ## 🙏 Acknowledgments
 
-- All car brands and logos are property of their respective owners
+- All car brands and logos are the property of their respective owners
 - Video assets included for demonstration purposes
 
----
-
-## 👨‍💻 AUTHOR 
-
-### Vinaal R
-
-Passionate Learner | Aspiring Developer | Python Enthusiast
-
-### Contact me through 
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinaal/) [![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?logo=github&logoColor=white)](https://github.com/Dark-Vinaal) 
-
-<a href="https://vinaalr.netlify.app/">
-  <img src="https://img.shields.io/badge/VR%20-%20Portfolio-d5d5d5?style=for-the-badge&labelColor=0A0209&color=d5d5d5&logoColor=0A0209" />
-</a>
+> *Built with ❤️ for car enthusiasts*
 
 ---
 
-> **Built with ❤️ for car enthusiasts**
+## 📄 License
+
+This project is released under the **Apache License 2.0**,
+
+- ✔ You can use it
+- ✔ You can modify it
+- ✔ You can share it
+- ✔ You can contribute
+- ✔ Patent use is protected
+- ℹ State any changes you make
 
 ---
+
+## 👨‍💻 Author
+
+**Vinaal R**
+
+<p align="left">
+  <a href="https://vinaalr.netlify.app/">
+    <img src="https://img.shields.io/badge/View_Portfolio-1F0A0D?style=for-the-badge&logo=netlify&logoColor=EF4444" alt="View Portfolio"/>
+  </a>
+  <a href="https://darkxzz.netlify.app/">
+    <img src="https://img.shields.io/badge/Explore_Linktree-1F0A0D?style=for-the-badge&logo=linktree&logoColor=F87171" alt="Explore Linktree"/>
+  </a>
+  <a href="https://www.linkedin.com/in/vinaal/">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-1F0A0D?style=for-the-badge&logo=linkedin&logoColor=DC2626" alt="Connect on LinkedIn"/>
+  </a>
+  <a href="https://github.com/Dark-Vinaal">
+    <img src="https://img.shields.io/badge/Open_GitHub_Profile-1F0A0D?style=for-the-badge&logo=github&logoColor=B91C1C" alt="Follow Me On GitHub Profile"/>
+  </a>
+</p>
+
+---
+
+> ⭐ *If you found this project useful, consider giving it a star and sharing it with fellow car enthusiasts!*
 
 ---
